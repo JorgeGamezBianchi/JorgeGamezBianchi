@@ -1,6 +1,7 @@
 <!-- ================= BANNER ================= -->
 <div align="center">
-  <img src="https://i.postimg.cc/90dynnrL/Linked-In-Portada-5.png" alt="Jorge Gamez Bianchi" width="100%">
+  <img src="assets/LinkedInBanner.png" alt="Jorge Gamez Bianchi" width="100%">
+  <!-- <img src="https://i.postimg.cc/90dynnrL/Linked-In-Portada-5.png" alt="Jorge Gamez Bianchi" width="100%"> -->
   <!--<img src="https://media.licdn.com/dms/image/v2/D5616AQFOI01BLC0hpA/profile-displaybackgroundimage-shrink_200_800/B56Z_OBwhHGUAQ-/0/1785867995476?e=1797465600&v=beta&t=mVq-FOXVRPOtEQqm3z3AyUP55Q4BC7tQTgQWnvvFLwY" alt="Jorge Gamez Bianchi" width="100%"> -->
   
 </div>
@@ -9,6 +10,7 @@
 <div align="center">
 
 # Jorge Gamez Bianchi
+
 ### Full-Stack .NET Developer · Sistemas empresariales ERP/CRM
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jorge_Gamez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorge-gamez-bianchi)
@@ -33,9 +35,11 @@ Full-Stack .NET Developer con **<!--EXP_DEV-->4+<!--/EXP_DEV--> años** de exper
 ---
 
 <!-- ================= STACK ================= -->
+
 ## Stack tecnológico
 
 ### Backend
+
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -45,6 +49,7 @@ Full-Stack .NET Developer con **<!--EXP_DEV-->4+<!--/EXP_DEV--> años** de exper
 ![.NET moderno](https://img.shields.io/badge/.NET_moderno-en_pr%C3%A1ctica-6c757d?style=flat-square&logo=dotnet&logoColor=white)
 
 ### Frontend
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -54,16 +59,19 @@ Full-Stack .NET Developer con **<!--EXP_DEV-->4+<!--/EXP_DEV--> años** de exper
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 
 ### Bases de datos
+
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 ### Móvil (Android)
+
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0b8207?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 ### DevOps, IDEs y herramientas
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -73,6 +81,7 @@ Full-Stack .NET Developer con **<!--EXP_DEV-->4+<!--/EXP_DEV--> años** de exper
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white)
 
 ### IA y automatización
+
 ![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=flat-square&logo=opencode&logoColor=white)
 ![Antigravity CLI](https://img.shields.io/badge/Antigravity%20CLI-732bb5?style=flat-square&logo=google%20gemini&logoColor=white)
 
@@ -108,6 +117,7 @@ Full-Stack .NET Developer con **<!--EXP_DEV-->4+<!--/EXP_DEV--> años** de exper
 ---
 
 <!-- ================= PROYECTOS ================= -->
+
 ## Proyectos
 
 > Proyectos desarrollados en ASF Softlution. El código es privado; aquí se describe su alcance y las decisiones técnicas.
@@ -119,12 +129,14 @@ ERP para la administración integral de la empresa: colaboradores, asistencia, h
 **Mi participación:** desarrollo de nuevos módulos, optimización de consultas SQL, mantenimiento y atención a usuarios finales.
 
 **Impacto**
+
 - 100+ usuarios activos al día
 - 6 módulos entregados
 - 1 proceso automatizado para la verificación de documentos de vehículos
 - Hasta 20% de mejora de rendimiento en consultas SQL mediante stored procedures
 
 **Arquitectura**
+
 - **Aplicación web** (ASP.NET MVC 5): ~60 controladores y ~70 clases de lógica de negocio separadas de la capa de presentación, 17 dominios de negocio y 12 reportes RDLC.
 - **Servicio biométrico** (Windows Service con OWIN + SignalR): captura y autenticación de huella digital en tiempo real.
 - **Aplicación de validación** (WinForms): validación de huellas conectada al servicio biométrico.
@@ -173,6 +185,7 @@ Qué problema resuelve y para quién (1 o 2 líneas).
 ---
 
 <!-- ================= FORMACIÓN ================= -->
+
 ## Formación
 
 - Maestría en Habilidades Directivas (trunca)
@@ -182,6 +195,7 @@ Qué problema resuelve y para quién (1 o 2 líneas).
 ---
 
 <!-- ================= STACKMIND ================= -->
+
 ## StackMind · Próximamente
 
 Contenido sobre herramientas de IA y automatización para desarrolladores.
