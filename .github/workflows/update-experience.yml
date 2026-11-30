@@ -24,7 +24,7 @@ jobs:
     steps:
       # 1) Descarga el repositorio
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # 2) Calcula los años completos y reemplaza el texto entre los marcadores del README
       - name: Calcular años y actualizar README
