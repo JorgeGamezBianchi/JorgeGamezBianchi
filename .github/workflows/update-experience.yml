@@ -1,0 +1,79 @@
+# Actualiza automáticamente los contadores de años de experiencia del README.
+name: Actualizar años de experiencia
+
+on:
+  # Se ejecuta el día 1 de cada mes a las 06:00 UTC
+  schedule:
+    - cron: "0 6 1 * *"
+  # Permite ejecutarlo manualmente desde la pestaña Actions
+  workflow_dispatch:
+
+# Permiso necesario para que el workflow pueda hacer commit del README
+permissions:
+  contents: write
+
+env:
+  # Fecha de inicio en desarrollo (formato AAAA-MM-DD)
+  DEV_START: "2022-02-01"
+  # Fecha de inicio en TI, soporte técnico (formato AAAA-MM-DD)
+  IT_START: "2019-02-01"
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      # 1) Descarga el repositorio
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # 2) Calcula los años completos y reemplaza el texto entre los marcadores del README
+      - name: Calcular años y actualizar README
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          from datetime import date
+
+          def full_years(start_iso: str) -> int:
+              """Devuelve los años completos transcurridos desde start_iso (AAAA-MM-DD) hasta hoy."""
+              y, m, d = map(int, start_iso.split("-"))
+              start, today = date(y, m, d), date.today()
+              # Resta 1 si aún no se cumple el aniversario de este año
+              return today.year - start.year - ((today.month, today.day) < (start.month, start.day))
+
+          def replace_marker(text: str, tag: str, value: str) -> str:
+              """Reemplaza el contenido entre <!--TAG--> y <!--/TAG--> por value."""
+              pattern = rf"(<!--{tag}-->).*?(<!--/{tag}-->)"
+              return re.sub(pattern, lambda m: f"{m.group(1)}{value}{m.group(2)}", text, flags=re.S)
+
+          # Lee el README actual
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          # Calcula los valores con formato "N+"
+          dev_years = f"{full_years(os.environ['DEV_START'])}+"
+          it_years = f"{full_years(os.environ['IT_START'])}+"
+
+          # Aplica los reemplazos
+          content = replace_marker(content, "EXP_DEV", dev_years)
+          content = replace_marker(content, "EXP_IT", it_years)
+
+          # Guarda el README actualizado
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(content)
+
+          print(f"Desarrollo: {dev_years} | TI: {it_years}")
+          PY
+
+      # 3) Hace commit y push solo si el README cambió
+      - name: Commit de cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: actualizar años de experiencia"
+            git push
+          else
+            echo "Sin cambios en el README."
+          fi
